@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cabinet Dentaire du Dr Soumaya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-content">
+      <h1 class="logo">🦷 Cabinet Dentaire <span>Dr Chaimaa</span></h1>
+      <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#rendezvous">Rendez-vous</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+<section id="accueil" class="hero">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h2>Votre sourire, notre priorité</h2>
+      <p>Nous offrons des soins dentaires de qualité dans un cadre moderne et chaleureux. Prenez soin de votre sourire dès aujourd’hui !</p>
+      <a href="#rendezvous" class="btn">Prendre rendez-vous</a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- SERVICES -->
+  <section id="services" class="services container">
+    <h2>Nos Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="icons/detartrage.png" alt="">
+        <h3>Détartrage</h3>
+        <p>Un nettoyage complet pour éliminer le tartre et garder des gencives saines.</p>
+      </div>
+      <div class="service-card">
+        <img src="icons/carie.png" alt="">
+        <h3>Soins des caries</h3>
+        <p>Traitement rapide et indolore pour préserver la santé de vos dents.</p>
+      </div>
+      <div class="service-card">
+        <img src="icons/implant.png" alt="">
+        <h3>Implants dentaires</h3>
+        <p>Remplacez vos dents manquantes grâce à des implants fiables et durables.</p>
+      </div>
+      <div class="service-card">
+        <img src="icons/blanchiment.png" alt="">
+        <h3>Blanchiment</h3>
+        <p>Un sourire plus éclatant en seulement quelques séances.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RENDEZ-VOUS -->
+  <section id="rendezvous" class="rendezvous">
+    <div class="container">
+      <h2>Prendre Rendez-vous</h2>
+      <p>Remplissez le formulaire ci-dessous pour réserver une consultation.</p>
+
+      <!-- Ce formulaire sera plus tard relié à PHP/MySQL -->
+       <form class="form" action="rendezvous.php" method="POST">
+        <input type="text" name="nom" placeholder="Nom complet" required>
+        <input type="email" name="email" placeholder="Adresse email" required>
+        <input type="tel" name="telephone" placeholder="Numéro de téléphone" required>
+        <input type="date" name="date" required>
+        <textarea name="message" placeholder="Motif du rendez-vous (facultatif)"></textarea>
+        <button type="submit" class="btn">Envoyer</button>
+      </form>
+
+      <p class="note">📅 Plus tard, ce formulaire enverra les données vers une base MySQL grâce à PHP.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container">
+    <h2>Contact & Localisation</h2>
+    <div class="contact-info">
+      <p><strong>📍 Adresse :</strong> 123 Rue Principale, Oran</p>
+      <p><strong>📞 Téléphone :</strong> 0555 00 00 00</p>
+      <p><strong>✉️ Email :</strong> contact@cabinet-soumaya.dz</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Cabinet Dentaire du Dr Soumaya — Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
